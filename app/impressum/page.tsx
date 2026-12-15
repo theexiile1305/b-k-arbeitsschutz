@@ -11,7 +11,7 @@ export default function Impressum() {
       <div className="space-y-6 text-bk-gray leading-relaxed">
         <section>
           <h2 className="text-xl font-bold text-bk-dark mb-2 font-bk-heading">
-            Angaben gemäß § 5 TMG
+            Angaben gemäß § 5 DDG
           </h2>
           <p>
             BK Arbeitsschutz
